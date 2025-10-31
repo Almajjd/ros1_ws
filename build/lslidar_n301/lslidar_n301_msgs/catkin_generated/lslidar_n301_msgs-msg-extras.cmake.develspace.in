@@ -1,0 +1,2 @@
+set(lslidar_n301_msgs_MESSAGE_FILES "/home/ammazzeed/ros1_ws/src/lslidar_n301/lslidar_n301_msgs/msg/LslidarN301Packet.msg;/home/ammazzeed/ros1_ws/src/lslidar_n301/lslidar_n301_msgs/msg/LslidarN301Point.msg;/home/ammazzeed/ros1_ws/src/lslidar_n301/lslidar_n301_msgs/msg/LslidarN301Scan.msg;/home/ammazzeed/ros1_ws/src/lslidar_n301/lslidar_n301_msgs/msg/LslidarN301Sweep.msg")
+set(lslidar_n301_msgs_SERVICE_FILES "")
